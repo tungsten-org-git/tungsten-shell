@@ -6,7 +6,7 @@ colorTo: red
 sdk: static
 license: mit
 pinned: false
-short_description: Shared design tokens, topbar, backup contract and esbuild single-file builder for Tungsten apps
+short_description: Shared tokens, topbar, backup contract, single-file build
 ---
 
 # Tungsten Shell
