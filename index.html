@@ -50,8 +50,8 @@
         <p><a href="js/shell.js">shell.js</a> wires the theme, offline pill, "Download Offline HTML" and settings backup controls. <a href="js/backup.js">backup.js</a> defines the <code>{ app: "tungsten-&lt;name&gt;", version: 1, state }</code> envelope plus JSON/CSV export helpers.</p>
       </article>
       <article class="card">
-        <h2>One build pipeline</h2>
-        <p><a href="scripts/build-single.mjs">scripts/build-single.mjs</a> bundles the Version A entry with esbuild, inlines CSS and writes one HTML file that runs from <code>file://</code>. Configure it with <a href="build.config.example.json">build.config.example.json</a>.</p>
+        <h2>esbuild single-file bundler</h2>
+        <p><a href="scripts/build-single.mjs">scripts/build-single.mjs</a> bundles the Version A entry with esbuild, inlines CSS and writes one HTML file that runs from <code>file://</code>. This is not a zero-build setup: rebuild Version B after each source change. Configure it with <a href="build.config.example.json">build.config.example.json</a>.</p>
       </article>
     </section>
 

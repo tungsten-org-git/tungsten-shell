@@ -13,6 +13,8 @@ short_description: Shared tokens, topbar, backup contract, single-file build
 
 **Tungsten Shell** is the shared template behind the Tungsten suite. Copy these files into an app so every tool has the same design, the same local-first behaviour, and the same build.
 
+**Build model:** Tungsten Shell uses an **esbuild single-file bundler**, not a zero-build setup. Each app keeps its source in `version-a/` and ships a prebuilt `version-b/` file made by `scripts/build-single.mjs`. Rebuild after every source change.
+
 ## What is inside
 
 | File | Purpose |
@@ -23,7 +25,7 @@ short_description: Shared tokens, topbar, backup contract, single-file build
 | `css/components.css` | Core buttons, badges, cards, fields, modal, settings, toast and empty states. |
 | `js/backup.js` | Shared backup contract `{ app: "tungsten-<name>", version: 1, state }`, JSON/CSV export helpers and file download. |
 | `js/shell.js` | Theme, toast, modal, offline pill, "Download Offline HTML" button and standard backup controls. |
-| `scripts/build-single.mjs` | One esbuild pipeline: Version A (PWA files) to Version B (one standalone HTML file). |
+| `scripts/build-single.mjs` | The esbuild single-file bundler: Version A (PWA files) to Version B (one standalone HTML file). |
 | `build.config.example.json` | Example config for the build script. |
 
 ## Standard layout in every Tungsten app
@@ -101,6 +103,8 @@ Optional `prelude` config names a module that exports `async function prelude(ct
 | [Tungsten X-Ray](https://huggingface.co/spaces/tungsten-org/tungsten-xray) | https://tungsten-org-tungsten-xray.static.hf.space/ | BYOK RPC, JSON/CSV export, dark-first theme |
 | [Tungsten Write](https://huggingface.co/spaces/tungsten-org/tungsten-write) | https://tungsten-org-tungsten-write.static.hf.space/ | Markdown editor, `?mode=focus`, `.md`/`.html`/`.pdf`/`.docx` export |
 | [OpenPolyglot](https://huggingface.co/spaces/tungsten-org/openpolyglot) | https://tungsten-org-openpolyglot.static.hf.space/ | Russian + Polish courses, shared backup contract |
+| Tungsten Grid (`tungsten-grid`) | — | **Planned (not yet published)** |
+| Tungsten Voxel (`tungsten-voxel`) | — | **Planned (not yet published)** |
 
 ## License
 
