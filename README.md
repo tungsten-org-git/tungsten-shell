@@ -110,7 +110,7 @@ Optional `prelude` config names a module that exports `async function prelude(ct
 
 ## Suite site
 
-The whole suite also runs from one free site: https://tungsten-suite-p2h5ie.freebuff.site/ (source: `tungsten-site`). It hosts copies of the apps under `/xray/`, `/write/`, `/calc/` and `/openpolyglot/`, plus single-file downloads, guides and a one-file backup for all apps on that site.
+The whole suite also runs from one free site: https://tungsten-suite.tungsten-org.workers.dev/ (source: `tungsten-site`). It hosts copies of the apps under `/xray/`, `/write/`, `/calc/` and `/openpolyglot/`, plus single-file downloads, guides and a one-file backup for all apps on that site.
 
 ## License
 
