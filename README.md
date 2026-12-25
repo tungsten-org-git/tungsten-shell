@@ -25,6 +25,8 @@ short_description: Shared tokens, topbar, backup contract, single-file build
 | `css/components.css` | Core buttons, badges, cards, fields, modal, settings, toast and empty states. |
 | `js/backup.js` | Shared backup contract `{ app: "tungsten-<name>", version: 1, state }`, JSON/CSV export helpers and file download. |
 | `js/shell.js` | Theme, toast, modal, offline pill, "Download Offline HTML" button and standard backup controls. |
+| `js/metrics.js` | Cookie-free aggregate counts: sends only the app name and one event name to the suite counter (no cookies, no IDs). Skips offline use and single-file builds. Copy it into an app and set `APP`. |
+| `js/install.js` | Small install bar that uses the browser's own install prompt, shown only after the app dispatches `tungsten:task-done`. |
 | `scripts/build-single.mjs` | The esbuild single-file bundler: Version A (PWA files) to Version B (one standalone HTML file). |
 | `build.config.example.json` | Example config for the build script. |
 
@@ -105,6 +107,10 @@ Optional `prelude` config names a module that exports `async function prelude(ct
 | [OpenPolyglot](https://huggingface.co/spaces/tungsten-org/openpolyglot) | https://tungsten-org-openpolyglot.static.hf.space/ | Russian + Polish courses, shared backup contract |
 | Tungsten Grid (`tungsten-grid`) | — | **Planned (not yet published)** |
 | Tungsten Voxel (`tungsten-voxel`) | — | **Planned (not yet published)** |
+
+## Suite site
+
+The whole suite also runs from one free site: https://tungsten-suite-p2h5ie.freebuff.site/ (source: `tungsten-site`). It hosts copies of the apps under `/xray/`, `/write/`, `/calc/` and `/openpolyglot/`, plus single-file downloads, guides and a one-file backup for all apps on that site.
 
 ## License
 
